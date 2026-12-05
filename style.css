@@ -1,0 +1,287 @@
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #e9efe5;
+    font-family: Georgia, serif;
+    color: #234b35;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+/* OPENING PAGE */
+
+.opening {
+    background-color: #f9f7ef;
+    width: 100%;
+    max-width: 430px;
+    padding: 35px 25px;
+    text-align: center;
+    border: 1px solid #c5d2bd;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(35, 75, 53, 0.12);
+}
+
+/* HER PICTURE */
+
+.her-picture {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+/* TEXT */
+
+.small-text {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #718c70;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    font-weight: normal;
+}
+
+.opening p {
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+h2 {
+    font-size: 20px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+    color: #315e40;
+}
+
+/* OPEN BUTTON */
+
+.open-button {
+    display: inline-block;
+    background-color: #315e40;
+    color: white;
+    text-decoration: none;
+    padding: 14px 45px;
+    border-radius: 5px;
+    letter-spacing: 3px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.open-button:hover {
+    background-color: #1d3d2b;
+}/* CONFIRMATION PAGE */
+
+.back-link {
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+.back-link a {
+    color: #718c70;
+    text-decoration: none;
+}/* POEM PAGE */
+
+.poem-page {
+    background-color: #f9f7ef;
+    width: 100%;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 45px 30px;
+    border: 1px solid #c5d2bd;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.poem-title {
+    font-size: 32px;
+    font-weight: normal;
+    line-height: 1.4;
+    margin: 25px 0;
+    color: #234b35;
+}
+
+.poem-content {
+    text-align: left;
+    margin: 35px 0;
+}
+
+.poem-content p {
+    font-size: 16px;
+    line-height: 2;
+    color: #455d49;
+    margin-bottom: 25px;
+}
+
+.poem-page .open-button {
+    margin-top: 15px;
+}
+
+@media (max-width: 480px) {
+    .poem-page {
+        padding: 35px 22px;
+    }
+
+    .poem-title {
+        font-size: 27px;
+    }
+
+    .poem-content p {
+        font-size: 15px;
+        line-height: 1.9;
+    }
+}/* GALLERY PAGE */
+.gallery-page {
+    background-color: #f9f7ef;
+    width: 100%;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 40px 25px;
+    border: 1px solid #c5d2bd;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.photo-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin: 35px 0;
+}
+
+.photo-gallery img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+@media (max-width: 480px) {
+    .photo-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-gallery img {
+        height: 350px;
+    }
+}/* FINAL QUESTION PAGE */
+.question-page,
+.answer-page {
+    background-color: #f9f7ef;
+    width: 100%;
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 50px 25px;
+    border: 1px solid #c5d2bd;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.question-title {
+    font-size: 32px;
+    line-height: 1.5;
+    font-weight: normal;
+    margin: 30px 0;
+}
+
+.question-text {
+    font-size: 20px;
+    line-height: 1.8;
+    margin: 25px 0 40px;
+    color: #455d49;
+}
+
+.answer-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    align-items: center;
+}
+
+.yes-button {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    background-color: #c62828;
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+    border-radius: 8px;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.no-button {
+    display: block;
+    color: #718c70;
+    text-decoration: none;
+    padding: 12px 35px;
+    border: 1px solid #c5d2bd;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.question-footer {
+    margin-top: 40px;
+    font-size: 13px;
+    color: #718c70;
+}
+
+/* YES PAGE */
+.thank-you-title {
+    font-size: 30px;
+    font-weight: normal;
+    line-height: 1.5;
+    margin: 25px 0;
+}
+
+.thank-you-text {
+    font-size: 16px;
+    line-height: 2;
+    color: #455d49;
+    margin: 25px 0;
+}
+
+.hug-emoji {
+    font-size: 85px;
+    margin: 30px 0;
+}
+
+.hug-text {
+    font-size: 20px;
+    font-weight: normal;
+    color: #315e40;
+}
+
+/* NO PAGE */
+.unavailable-title {
+    font-size: 75px;
+    color: #315e40;
+    margin: 25px 0;
+    font-weight: normal;
+}
+
+@media (max-width: 480px) {
+    .question-title {
+        font-size: 26px;
+    }
+
+    .question-page,
+    .answer-page {
+        padding: 40px 22px;
+    }
+}
